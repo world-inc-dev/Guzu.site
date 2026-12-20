@@ -1,36 +1,1645 @@
-<!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#10131f"><meta name="description" content="Guzu.site introduces Lofthela activities, learning, community and marketplace. Join through MwebazeErias.">
-<title>Guzu.site — Explore Lofthela with MwebazeErias</title>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102a43">
+
+<title>Guzu.site | Digital Activities & Online Opportunities</title>
+
+<meta name="description" content="Explore online activities, digital learning, community experiences, tasks and opportunities at Guzu.site.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#0c1020;--panel:#171c30;--line:#303953;--white:#f8f9ff;--muted:#b1bad0;--pink:#ff5ca9;--violet:#9274ff;--mint:#59e0ad}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 0,#35214d 0,transparent 34%),radial-gradient(ellipse at 5% 35%,#1e2b4a 0,transparent 35%),var(--bg);color:var(--white);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Arial}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.brand{font-size:1.5rem;font-weight:900;letter-spacing:-1px}.brand span{color:var(--pink)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.9rem}.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:13px 20px;border-radius:13px;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(100deg,var(--pink),var(--violet));box-shadow:0 10px 32px #a84c9b35}.outline{border:1px solid #48516d;background:#1b2034}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:65px 0 55px}.badge{display:inline-flex;align-items:center;gap:9px;border:1px solid #414963;background:#171b2d;border-radius:999px;padding:7px 13px;color:#dce4f8;font-size:.83rem}.dot{height:8px;width:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint)}h1{font-size:clamp(2.8rem,6vw,5.1rem);line-height:1.03;letter-spacing:-3px;margin:23px 0}h1 em{font-style:normal;color:transparent;background:linear-gradient(90deg,var(--pink),#a991ff);background-clip:text}.lead{font-size:1.1rem;color:var(--muted);max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}.sub{font-size:.82rem;color:#929db8}.dash{border:1px solid #3a425e;border-radius:25px;padding:24px;background:linear-gradient(145deg,#222842,#15192b);box-shadow:0 25px 70px #0005}.dashhead{display:flex;gap:14px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.logoicon{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--pink),var(--violet));display:grid;place-items:center;font-weight:900;font-size:1.4rem}.dashhead h3{margin:0}.dashhead small{color:var(--muted)}.online{color:var(--mint);font-size:.8rem}.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.stat{background:#1c2238;border:1px solid #343d58;border-radius:15px;padding:15px}.stat b{display:block;font-size:1.15rem}.stat small{color:var(--muted)}.taskline{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #343b54}.taskline span{color:var(--muted);font-size:.9rem}.section{padding:54px 0}.section h2{font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-1.5px;margin:0 0 8px}.intro{color:var(--muted);max-width:700px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}.card{border:1px solid var(--line);background:var(--panel);border-radius:19px;padding:22px}.ico{height:43px;width:43px;border-radius:13px;background:#332541;color:#ff9bc9;display:grid;place-items:center;font-size:1.25rem;margin-bottom:13px}.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:.94rem}.tag{display:inline-block;margin-top:13px;color:#ff9bc9;font-size:.78rem;font-weight:700}.demoarea{margin-top:26px;border:1px solid #39415e;border-radius:22px;padding:23px;background:#161b2d}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:18px}.tab{border:1px solid #414a66;background:#20263b;color:#dbe1f3;border-radius:10px;padding:9px 13px;cursor:pointer;font:inherit}.tab.active{background:linear-gradient(100deg,#9a4b8d,#6650a7);border-color:transparent;color:white}.demo{background:#20263b;border-radius:15px;padding:20px;min-height:155px}.demo h3{margin:0 0 7px}.demo p{color:var(--muted);margin:0 0 15px}.choice{border:1px solid #4a5471;background:#2a3149;color:#fff;border-radius:10px;padding:9px 13px;margin:4px;cursor:pointer}.choice.selected{background:#5a3974;border-color:#c78cff}.feedback{color:var(--mint);font-size:.88rem;margin-top:12px;min-height:22px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}.step{padding:20px;border-left:2px solid var(--pink);background:#151a2c;border-radius:0 15px 15px 0}.step strong{color:#ff91c3}.notice{border:1px solid #4c405f;background:#211d30;border-radius:16px;padding:19px;color:#d5cfe5;margin-top:23px;font-size:.9rem}.cta{text-align:center;border:1px solid #3a4160;border-radius:25px;padding:42px 22px;margin:45px 0;background:linear-gradient(120deg,#2a1c3c,#171b2d)}.cta p{color:var(--muted)}footer{border-top:1px solid #252b41;padding:26px 0 40px;color:#929bb5;font-size:.83rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-@media(max-width:780px){.hero{grid-template-columns:1fr;padding-top:35px}.grid,.steps{grid-template-columns:1fr}.navlinks{display:none}h1{letter-spacing:-2px}.dash{max-width:560px}}
-</style></head><body>
-<header class="wrap nav"><a class="brand" href="#">guzu<span>.site</span></a><nav class="navlinks"><a href="#activities">Activities</a><a href="#try">Try a sample</a><a href="#learn">Courses</a></nav><a class="btn outline" href="https://lofthela.com/user/register.php?ref=MwebazeErias" target="_blank" rel="noopener">Join Lofthela ↗</a></header>
-<main><section class="wrap hero"><div><div class="badge"><i class="dot"></i> Your Lofthela guide · MwebazeErias</div><h1>Small tasks.<br>New skills.<br><em>One place.</em></h1><p class="lead">Welcome to Guzu.site — your friendly introduction to Lofthela. Explore bite-sized activities, learn useful digital skills, connect with people and discover the community marketplace. Start by seeing what the activities look like.</p><div class="actions"><a class="btn primary" href="https://lofthela.com/user/register.php?ref=MwebazeErias" target="_blank" rel="noopener">Create your Lofthela account ↗</a><a class="btn outline" href="#activities">Explore activities ↓</a></div><p class="sub">Referral username: <strong>MwebazeErias</strong> · Guzu.site is an independent introduction page.</p></div>
-<div class="dash"><div class="dashhead"><div class="logoicon">L</div><div><h3>Lofthela activity hub</h3><small>Learn · Participate · Explore</small><div class="online">● Sample activity preview</div></div></div><div class="statgrid"><div class="stat"><small>AI Training</small><b>Quick tasks</b><small>Compare & label</small></div><div class="stat"><small>Reviews</small><b>Rate places</b><small>Honest feedback</small></div><div class="stat"><small>Learning</small><b>Short courses</b><small>Skills & quizzes</small></div><div class="stat"><small>Community</small><b>Chat & shop</b><small>Explore members</small></div></div><div class="taskline"><b>Today's activities</b><span>Choose what interests you</span></div><div class="taskline"><b>Learn something useful</b><span>At your own pace</span></div><div class="taskline"><b>Discover the marketplace</b><span>Browse community listings</span></div><p class="sub">Illustrative preview only; this panel is not a live Lofthela member dashboard.</p></div></section>
-<section class="wrap section" id="activities"><h2>What can you do on Lofthela?</h2><p class="intro">Lofthela brings together short activities and learning features. Each activity has its own instructions and eligibility; rewards, if available, depend on the platform's rules and successful completion.</p><div class="grid">
-<article class="card"><div class="ico">✧</div><h3>AI Training</h3><p>Compare AI answers, check statements and label short pieces of information to help improve AI systems.</p><span class="tag">Think · Compare · Answer</span></article>
-<article class="card"><div class="ico">★</div><h3>Hotel & App Reviews</h3><p>Share genuine feedback by rating places or apps and noting what you liked or what could improve.</p><span class="tag">Rate · Review · Share</span></article>
-<article class="card"><div class="ico">⌘</div><h3>Short Courses</h3><p>Learn computer basics, website building, Python, cybersecurity, spreadsheets and other topics with short lessons and quizzes.</p><span class="tag">Learn · Practise · Quiz</span></article>
-<article class="card"><div class="ico">☏</div><h3>Chat & Community</h3><p>Discover friendly conversation features and interact with people in other places, following platform guidelines.</p><span class="tag">Connect · Communicate</span></article>
-<article class="card"><div class="ico">♫</div><h3>Discover Music</h3><p>Explore short music previews and discover tracks you might enjoy.</p><span class="tag">Listen · Discover</span></article>
-<article class="card"><div class="ico">▦</div><h3>Lofthela Market</h3><p>Browse member and community product listings. Follow Lofthela's official marketplace safety and payment instructions.</p><span class="tag">Browse · Explore · Shop</span></article>
-</div></section>
-<section class="wrap section" id="try"><h2>Try a sample activity</h2><p class="intro">Tap an activity and interact with this simple practice example. These samples run on Guzu.site only; they don't submit tasks or add rewards to a Lofthela account.</p><div class="demoarea"><div class="tabs"><button class="tab active" data-demo="ai">AI Training</button><button class="tab" data-demo="review">Rate a hotel</button><button class="tab" data-demo="brain">Brain teaser</button></div><div class="demo" id="demo"><h3>AI safety check</h3><p>Which answer gives safer advice?</p><button class="choice" data-answer="wrong">Share your password with support.</button><button class="choice" data-answer="right">Never share your password or PIN.</button><div class="feedback" id="feedback"></div></div></div></section>
-<section class="wrap section" id="learn"><h2>Get started in three easy steps</h2><p class="intro">No need to rush. Read the details and make your own decision.</p><div class="steps"><div class="step"><strong>01 · Explore</strong><h3>See what’s available</h3><p>Browse the official Lofthela site and review its activities and features.</p></div><div class="step"><strong>02 · Understand</strong><h3>Check the terms</h3><p>Review registration, activation, task conditions, reward rules and withdrawal requirements before paying or sharing information.</p></div><div class="step"><strong>03 · Decide</strong><h3>Join if it suits you</h3><p>Use the official account creation page and take things at a pace that works for you.</p></div></div><div class="notice"><strong>Keep it realistic:</strong> Lofthela is a rewards and engagement platform, not a guaranteed job or salary. Rewards are not guaranteed and can vary by task, location, eligibility and platform rules. Verify costs and terms directly on Lofthela. Never share your password, mobile-money PIN or one-time codes with anyone.</div></section>
-<section class="wrap"><div class="cta"><h2>Ready to explore Lofthela?</h2><p>Create your account through the Lofthela registration page using the referral username MwebazeErias.</p><a class="btn primary" href="https://lofthela.com/user/register.php?ref=MwebazeErias" target="_blank" rel="noopener">Continue to Lofthela registration ↗</a></div></section></main>
-<footer class="wrap"><span>© 2026 Guzu.site · Lofthela activity introduction</span><span>Referral: MwebazeErias · Independent landing page, not the official Lofthela website</span></footer>
+:root {
+  --primary: #102a43;
+  --primary2: #173f5f;
+  --blue: #2477a9;
+  --teal: #16b8a6;
+  --teal-light: #e7faf7;
+  --bg: #f4f8fb;
+  --white: #ffffff;
+  --text: #34495e;
+  --muted: #7b8b9b;
+  --border: #e4edf3;
+  --shadow: 0 12px 35px rgba(16,42,67,.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--primary);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1150px, 92%);
+  margin: auto;
+}
+
+/* HEADER */
+
+header {
+  background: rgba(255,255,255,.97);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(15px);
+}
+
+.navbar {
+  min-height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.logo-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, var(--primary), var(--teal));
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+  font-weight: 900;
+}
+
+.logo span {
+  color: var(--teal);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.nav-links a:hover {
+  color: var(--teal);
+}
+
+.nav-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 21px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 800;
+  border: none;
+  transition: .2s ease;
+}
+
+.btn-primary {
+  background: var(--teal);
+  color: white;
+  box-shadow: 0 7px 20px rgba(22,184,166,.2);
+}
+
+.btn-primary:hover {
+  background: #109c8d;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+  background: white;
+  color: var(--primary);
+}
+
+.btn-outline:hover {
+  border-color: var(--teal);
+}
+
+.menu-btn {
+  display: none;
+  border: none;
+  background: var(--teal-light);
+  color: var(--primary);
+  padding: 10px;
+  border-radius: 9px;
+  font-size: 20px;
+}
+
+/* HERO */
+
+.hero {
+  padding: 70px 0 65px;
+  background:
+    radial-gradient(circle at 85% 10%, #d8f7f2 0, transparent 30%),
+    linear-gradient(135deg, #f4f8fb, #eaf3f8);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 14px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  color: var(--primary2);
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 23px;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--teal);
+  border-radius: 50%;
+}
+
+h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  font-weight: 900;
+  margin-bottom: 23px;
+}
+
+.highlight {
+  color: var(--teal);
+}
+
+.hero-description {
+  max-width: 520px;
+  line-height: 1.85;
+  color: var(--text);
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.hero-points {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.hero-points span {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.hero-points b {
+  color: var(--teal);
+}
+
+.hero-image {
+  position: relative;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 24px;
+  box-shadow: 0 25px 60px rgba(16,42,67,.17);
+}
+
+.hero-floating {
+  position: absolute;
+  bottom: 22px;
+  left: -20px;
+  background: white;
+  border-radius: 14px;
+  padding: 17px 20px;
+  box-shadow: var(--shadow);
+  max-width: 230px;
+}
+
+.hero-floating strong {
+  font-size: 13px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.hero-floating small {
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* STATS / INFO */
+
+.info-strip {
+  background: white;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 23px 0;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.info-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--teal-light);
+  font-size: 20px;
+}
+
+.info-item strong {
+  display: block;
+  font-size: 12px;
+}
+
+.info-item small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 75px 0;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 42px;
+}
+
+.section-kicker {
+  color: var(--teal);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 13px;
+}
+
+.section-heading h2 {
+  font-size: clamp(28px,4vw,42px);
+  font-weight: 900;
+  letter-spacing: -1.8px;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.section-heading p {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ACTIVITIES */
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.activity-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: .25s;
+  box-shadow: 0 5px 20px rgba(16,42,67,.035);
+}
+
+.activity-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+  border-color: #b9e9e2;
+}
+
+.activity-image {
+  height: 190px;
+  overflow: hidden;
+  position: relative;
+}
+
+.activity-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .35s;
+}
+
+.activity-card:hover .activity-image img {
+  transform: scale(1.04);
+}
+
+.activity-tag {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: white;
+  color: var(--primary);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.activity-content {
+  padding: 23px;
+}
+
+.activity-content h3 {
+  font-size: 16px;
+  font-weight: 900;
+  margin-bottom: 11px;
+}
+
+.activity-content p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--text);
+  margin-bottom: 19px;
+}
+
+.activity-link {
+  color: var(--teal);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.activity-link span {
+  margin-left: 5px;
+}
+
+/* COMMUNITY */
+
+.community {
+  background: var(--primary);
+  color: white;
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.community-image img {
+  height: 370px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.community-copy h2 {
+  font-size: clamp(30px,4vw,45px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin-bottom: 20px;
+}
+
+.community-copy h2 span {
+  color: var(--teal);
+}
+
+.community-copy p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #c6d5e1;
+  margin-bottom: 23px;
+}
+
+.community-list {
+  display: grid;
+  gap: 13px;
+  margin-bottom: 27px;
+}
+
+.community-list div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.community-list b {
+  color: var(--teal);
+}
+
+/* LEARNING */
+
+.learning-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.learning-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.learning-copy h2 {
+  font-size: clamp(30px,4vw,42px);
+  font-weight: 900;
+  letter-spacing: -1.7px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.learning-copy p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--text);
+  margin-bottom: 22px;
+}
+
+.learning-points {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.learning-points div {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.learning-points span {
+  background: var(--teal-light);
+  color: var(--teal);
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+}
+
+/* HOW IT WORKS */
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+.step {
+  text-align: center;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 30px 25px;
+}
+
+.step-number {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  background: linear-gradient(135deg,var(--primary),var(--teal));
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 21px;
+  font-weight: 900;
+  margin: 0 auto 20px;
+}
+
+.step h3 {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.step p {
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* CTA */
+
+.cta-section {
+  padding: 25px 0 75px;
+}
+
+.cta-box {
+  background: linear-gradient(135deg,#102a43,#17657b);
+  padding: 55px 30px;
+  border-radius: 25px;
+  text-align: center;
+  color: white;
+}
+
+.cta-box h2 {
+  font-size: clamp(28px,4vw,43px);
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  margin-bottom: 15px;
+}
+
+.cta-box p {
+  max-width: 620px;
+  margin: 0 auto 25px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #d2e3eb;
+}
+
+.cta-box .btn {
+  background: var(--teal);
+  color: white;
+}
+
+/* FAQ */
+
+.faq-list {
+  max-width: 780px;
+  margin: auto;
+  display: grid;
+  gap: 12px;
+}
+
+details {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 19px 22px;
+}
+
+summary {
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+summary::after {
+  content: "+";
+  color: var(--teal);
+  font-size: 18px;
+}
+
+details[open] summary::after {
+  content: "−";
+}
+
+details p {
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #0a1e30;
+  color: white;
+  padding: 45px 0 25px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 35px;
+  flex-wrap: wrap;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #ffffff18;
+}
+
+.footer-brand p {
+  max-width: 340px;
+  color: #b7c8d5;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+  color: #d4e0e9;
+  font-size: 12px;
+}
+
+.footer-links a:hover {
+  color: var(--teal);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding-top: 22px;
+  color: #92a8b9;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* FLOATING BUTTON */
+
+.floating-join {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  z-index: 90;
+  border-radius: 50px;
+  box-shadow: 0 10px 30px rgba(22,184,166,.25);
+}
+
+/* MOBILE */
+
+@media(max-width:900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-copy {
+    text-align: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons,
+  .hero-points {
+    justify-content: center;
+  }
+
+  .hero-image {
+    max-width: 650px;
+    margin: auto;
+    width: 100%;
+  }
+
+  .activity-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .community-grid,
+  .learning-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .community-copy {
+    text-align: center;
+  }
+
+  .community-list {
+    max-width: 390px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+  }
+}
+
+@media(max-width:650px) {
+  .navbar {
+    min-height: 65px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    left: 4%;
+    right: 4%;
+    top: 68px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 20px;
+    flex-direction: column;
+    align-items: stretch;
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 9px 0;
+  }
+
+  .nav-actions .btn-outline {
+    display: none;
+  }
+
+  .nav-actions .btn {
+    padding: 11px 14px;
+    font-size: 11px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .hero {
+    padding: 45px 0;
+  }
+
+  h1 {
+    letter-spacing: -2px;
+  }
+
+  .hero-image img {
+    height: 290px;
+  }
+
+  .hero-floating {
+    left: 10px;
+    bottom: 10px;
+  }
+
+  section {
+    padding: 55px 0;
+  }
+
+  .activity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-image {
+    height: 210px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .info-item {
+    justify-content: flex-start;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .step {
+    padding: 25px;
+  }
+
+  .cta-box {
+    padding: 40px 22px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+  }
+
+  .floating-join {
+    bottom: 12px;
+    right: 12px;
+    padding: 12px 17px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <div class="container navbar">
+
+    <a href="#" class="logo">
+      <div class="logo-icon">G</div>
+      Guzu<span>.site</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#activities">Activities</a>
+      <a href="#community">Community</a>
+      <a href="#learning">Learning</a>
+      <a href="#how">How It Works</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="https://lofthela.com/user/register.php?ref=MwebazeErias"
+         class="btn btn-outline">Log In</a>
+
+      <a href="https://lofthela.com/user/register.php?ref=MwebazeErias"
+         class="btn btn-primary">Get Started ↗</a>
+
+      <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">
+        ☰
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div class="container hero-grid">
+
+    <div class="hero-copy">
+
+      <div class="hero-label">
+        <span class="live-dot"></span>
+        YOUR DIGITAL WORLD STARTS HERE
+      </div>
+
+      <h1>
+        Explore online activities.
+        <span class="highlight">Discover opportunities.</span>
+      </h1>
+
+      <p class="hero-description">
+        Welcome to Guzu.site. Explore online tasks, digital learning,
+        community experiences and interactive activities designed to help
+        you discover more of the digital world.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="https://lofthela.com/user/register.php?ref=MwebazeErias"
+           class="btn btn-primary">
+          Create Your Account →
+        </a>
+
+        <a href="#activities" class="btn btn-outline">
+          Explore Activities
+        </a>
+      </div>
+
+      <div class="hero-points">
+        <span><b>✓</b> Mobile friendly</span>
+        <span><b>✓</b> Multiple activities</span>
+        <span><b>✓</b> Learn and explore</span>
+      </div>
+
+    </div>
+
+    <div class="hero-image">
+
+      <img
+        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85"
+        alt="People using digital technology and working online">
+
+      <div class="hero-floating">
+        <strong>Welcome to Guzu.site</strong>
+        <small>
+          Explore activities, build your digital knowledge
+          and discover new online experiences.
+        </small>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- INFO STRIP -->
+
+<div class="info-strip">
+  <div class="container info-grid">
+
+    <div class="info-item">
+      <div class="info-icon">📱</div>
+      <div>
+        <strong>Mobile Friendly</strong>
+        <small>Explore on your phone or computer</small>
+      </div>
+    </div>
+
+    <div class="info-item">
+      <div class="info-icon">🎯</div>
+      <div>
+        <strong>Multiple Activities</strong>
+        <small>Discover different experiences</small>
+      </div>
+    </div>
+
+    <div class="info-item">
+      <div class="info-icon">🌍</div>
+      <div>
+        <strong>Digital Community</strong>
+        <small>Learn and connect online</small>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ACTIVITIES -->
+
+<section id="activities">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="section-kicker">Explore Guzu</div>
+
+      <h2>
+        Discover your next
+        <span class="highlight">digital activity.</span>
+      </h2>
+
+      <p>
+        Explore a variety of online experiences, digital tasks,
+        learning activities and community opportunities.
+      </p>
+    </div>
+
+    <div class="activity-grid">
+
+      <!-- TASKS -->
+
+      <article class="activity-card">
+        <div class="activity-image">
+          <img
+            src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=80"
+            alt="Digital work and online tasks"
+            loading="lazy">
+
+          <span class="activity-tag">Digital Work</span>
+        </div>
+
+        <div class="activity-content">
+          <h3>Online Tasks</h3>
+
+          <p>
+            Explore available online tasks, follow instructions,
+            complete eligible activities and check their requirements.
+          </p>
+
+          <a class="activity-link"
+             href="https://lofthela.com/user/register.php?ref=MwebazeErias">
+            Explore Tasks <span>→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- AI -->
+
+      <article class="activity-card">
+        <div class="activity-image">
+          <img
+            src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80"
+            alt="Artificial intelligence and digital technology"
+            loading="lazy">
+
+          <span class="activity-tag">AI Activities</span>
+        </div>
+
+        <div class="activity-content">
+          <h3>AI Training</h3>
+
+          <p>
+            Discover artificial intelligence activities, digital
+            practice exercises and ways to improve your technology skills.
+          </p>
+
+          <a class="activity-link"
+             href="https://lofthela.com/user/register.php?ref=MwebazeErias">
+            Explore AI Activities <span>→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- REVIEWS -->
+
+      <article class="activity-card">
+        <div class="activity-image">
+          <img
+            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80"
+            alt="Customer experience and reviewing products"
+            loading="lazy">
+
+          <span class="activity-tag">Feedback</span>
+        </div>
+
+        <div class="activity-content">
+          <h3>Reviews & Ratings</h3>
+
+          <p>
+            Explore feedback activities, review experiences
+            and learn how rating and review tasks work.
+          </p>
+
+          <a class="activity-link"
+             href="https://lofthela.com/user/register.php?ref=MwebazeErias">
+            Explore Reviews <span>→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- CHAT -->
+
+      <article class="activity-card">
+        <div class="activity-image">
+          <img
+            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80"
+            alt="People connecting and communicating"
+            loading="lazy">
+
+          <span class="activity-tag">Communication</span>
+        </div>
+
+        <div class="activity-content">
+          <h3>Chat Activities</h3>
+
+          <p>
+            Discover communication-based activities, interactive
+            chat experiences and opportunities to connect online.
+          </p>
+
+          <a class="activity-link"
+             href="https://lofthela.com/user/register.php?ref=MwebazeErias">
+            Explore Chat <span>→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- COURSES -->
+
+      <article class="activity-card">
+        <div class="activity-image">
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+            alt="Digital learning and online courses"
+            loading="lazy">
+
+          <span class="activity-tag">Education</span>
+        </div>
+
+        <div class="activity-content">
+          <h3>Online Courses</h3>
+
+          <p>
+            Learn useful skills, explore short courses and discover
+            knowledge that can support your digital journey.
+          </p>
+
+          <a class="activity-link"
+             href="https://lofthela.com/user/register.php?ref=MwebazeErias">
+            Start Learning <span>→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- GAMES -->
+
+      <article class="activity-card">
+        <div class="activity-image">
+          <img
+            src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80"
+            alt="Games and interactive digital entertainment"
+            loading="lazy">
+
+          <span class="activity-tag">Entertainment</span>
+        </div>
+
+        <div class="activity-content">
+          <h3>Games & Challenges</h3>
+
+          <p>
+            Explore interactive games, brain challenges,
+            knowledge activities and digital entertainment.
+          </p>
+
+          <a class="activity-link"
+             href="https://lofthela.com/user/register.php?ref=MwebazeErias">
+            Try Activities <span>→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- MUSIC -->
+
+      <article class="activity-card">
+        <div class="activity-image">
+          <img
+            src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=80"
+            alt="Music and audio entertainment"
+            loading="lazy">
+
+          <span class="activity-tag">Music</span>
+        </div>
+
+        <div class="activity-content">
+          <h3>Music & Discovery</h3>
+
+          <p>
+            Discover music-related experiences, audio previews
+            and different forms of online entertainment.
+          </p>
+
+          <a class="activity-link"
+             href="https://lofthela.com/user/register.php?ref=MwebazeErias">
+            Discover Music <span>→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- MARKETPLACE -->
+
+      <article class="activity-card">
+        <div class="activity-image">
+          <img
+            src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=900&q=80"
+            alt="Online marketplace and shopping"
+            loading="lazy">
+
+          <span class="activity-tag">Marketplace</span>
+        </div>
+
+        <div class="activity-content">
+          <h3>Digital Marketplace</h3>
+
+          <p>
+            Explore marketplace experiences, products, digital
+            opportunities and services that may be available.
+          </p>
+
+          <a class="activity-link"
+             href="https://lofthela.com/user/register.php?ref=MwebazeErias">
+            Explore Marketplace <span>→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- REFERRALS -->
+
+      <article class="activity-card">
+        <div class="activity-image">
+          <img
+            src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=80"
+            alt="People sharing ideas and connecting"
+            loading="lazy">
+
+          <span class="activity-tag">Community</span>
+        </div>
+
+        <div class="activity-content">
+          <h3>Referral Community</h3>
+
+          <p>
+            Discover referral tools, share information about activities
+            and learn how referral programmes work.
+          </p>
+
+          <a class="activity-link"
+             href="https://lofthela.com/user/register.php?ref=MwebazeErias">
+            Explore Community <span>→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- PROFILE -->
+
+      <article class="activity-card">
+        <div class="activity-image">
+          <img
+            src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80"
+            alt="People working together online"
+            loading="lazy">
+
+          <span class="activity-tag">Member Area</span>
+        </div>
+
+        <div class="activity-content">
+          <h3>Member Dashboard</h3>
+
+          <p>
+            Access your account, check activity information,
+            manage your profile and review available account features.
+          </p>
+
+          <a class="activity-link"
+             href="https://lofthela.com/user/register.php?ref=MwebazeErias">
+            Access Member Area <span>→</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+
+<section class="community" id="community">
+  <div class="container community-grid">
+
+    <div class="community-image">
+      <img
+        src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85"
+        alt="Friends and community members connecting"
+        loading="lazy">
+    </div>
+
+    <div class="community-copy">
+
+      <div class="section-kicker">Digital Community</div>
+
+      <h2>
+        Connect, explore and
+        <span>grow together.</span>
+      </h2>
+
+      <p>
+        Explore online experiences, learn about digital opportunities
+        and connect through community activities.
+        Guzu.site brings the digital activity experience together
+        in one simple landing page.
+      </p>
+
+      <div class="community-list">
+        <div><b>✓</b> Explore different online activities</div>
+        <div><b>✓</b> Discover learning opportunities</div>
+        <div><b>✓</b> Find interactive experiences</div>
+        <div><b>✓</b> Learn about available referral features</div>
+      </div>
+
+      <a href="https://lofthela.com/user/register.php?ref=MwebazeErias"
+         class="btn btn-primary">
+        Join the Community →
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- LEARNING -->
+
+<section id="learning">
+  <div class="container learning-grid">
+
+    <div class="learning-copy">
+
+      <div class="section-kicker">Learn & Improve</div>
+
+      <h2>
+        Build your digital knowledge
+        <span class="highlight">as you explore.</span>
+      </h2>
+
+      <p>
+        Online learning can help you discover useful skills,
+        understand digital tools and explore new ways of working
+        with technology.
+      </p>
+
+      <div class="learning-points">
+        <div><span>📚</span> Short learning activities</div>
+        <div><span>💻</span> Digital skills and technology</div>
+        <div><span>🤖</span> AI and online practice</div>
+        <div><span>🧠</span> Knowledge and interactive challenges</div>
+      </div>
+
+      <a href="https://lofthela.com/user/register.php?ref=MwebazeErias"
+         class="btn btn-primary">
+        Discover Learning →
+      </a>
+
+    </div>
+
+    <div class="learning-image">
+      <img
+        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85"
+        alt="Learning digital skills using technology"
+        loading="lazy">
+    </div>
+
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+
+<section id="how">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="section-kicker">Getting Started</div>
+
+      <h2>
+        Start exploring in
+        <span class="highlight">three simple steps.</span>
+      </h2>
+
+      <p>
+        Discover activities, understand their requirements
+        and take part in experiences that interest you.
+      </p>
+    </div>
+
+    <div class="steps-grid">
+
+      <div class="step">
+        <div class="step-number">1</div>
+
+        <h3>Create Your Account</h3>
+
+        <p>
+          Follow the registration process and review the
+          account requirements before proceeding.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">2</div>
+
+        <h3>Explore Activities</h3>
+
+        <p>
+          Discover available tasks, learning experiences,
+          community activities and other features.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">3</div>
+
+        <h3>Participate & Learn</h3>
+
+        <p>
+          Follow activity instructions, check eligibility
+          and explore the available experiences.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta-section">
+  <div class="container">
+
+    <div class="cta-box">
+
+      <h2>Ready to explore the digital world?</h2>
+
+      <p>
+        Discover online activities, digital learning,
+        community experiences and new opportunities.
+        Start your journey with Guzu.site.
+      </p>
+
+      <a href="https://lofthela.com/user/register.php?ref=MwebazeErias"
+         class="btn">
+        Get Started Today →
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+
+<section id="faq">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="section-kicker">Help Center</div>
+
+      <h2>
+        Frequently asked
+        <span class="highlight">questions.</span>
+      </h2>
+
+      <p>
+        Some important information before you get started.
+      </p>
+    </div>
+
+    <div class="faq-list">
+
+      <details>
+        <summary>What is Guzu.site?</summary>
+        <p>
+          Guzu.site is a landing website for discovering online
+          activities, digital learning, interactive experiences
+          and digital opportunities.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I use Guzu.site on my phone?</summary>
+        <p>
+          Yes. The website is designed to work on smartphones,
+          tablets and desktop computers.
+        </p>
+      </details>
+
+      <details>
+        <summary>What kinds of activities can I explore?</summary>
+        <p>
+          Activities featured here include online tasks,
+          AI learning, reviews, chat experiences, courses,
+          games, music, marketplace and community features.
+          Availability depends on the destination platform.
+        </p>
+      </details>
+
+      <details>
+        <summary>Does Guzu.site guarantee earnings?</summary>
+        <p>
+          No. Earnings are not guaranteed. Any rewards depend on
+          the actual activity, eligibility, approval and the
+          destination platform's current rules.
+        </p>
+      </details>
+
+      <details>
+        <summary>Are all activities free?</summary>
+        <p>
+          Costs and participation requirements may vary.
+          Check the activity rules, any activation or payment
+          requirements and withdrawal conditions before paying.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I get started?</summary>
+        <p>
+          Click a Get Started button, follow the account
+          registration instructions and review the rules
+          before participating.
+        </p>
+      </details>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+
+        <a href="#" class="logo">
+          <div class="logo-icon">G</div>
+          Guzu<span>.site</span>
+        </a>
+
+        <p>
+          Explore online activities, digital learning,
+          interactive experiences and opportunities
+          to discover more of the digital world.
+        </p>
+
+      </div>
+
+      <div class="footer-links">
+        <a href="#activities">Activities</a>
+        <a href="#community">Community</a>
+        <a href="#learning">Learning</a>
+        <a href="#how">How It Works</a>
+        <a href="#faq">FAQs</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <div>
+        © <span id="year"></span> Guzu.site. All rights reserved.
+      </div>
+
+      <div>
+        Participation and rewards are subject to platform rules.
+        Earnings are not guaranteed.
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+
+<!-- FLOATING JOIN BUTTON -->
+
+<a href="https://lofthela.com/user/register.php?ref=MwebazeErias"
+   class="btn btn-primary floating-join">
+  Get Started ↗
+</a>
+
 <script>
-const demos={
-ai:{title:'AI safety check',prompt:'Which answer gives safer advice?',choices:[['Share your password with support.','wrong'],['Never share your password or PIN.','right']],good:'Correct! Never share passwords, mobile-money PINs or one-time codes.',bad:'Try again. Keep passwords and PINs private.'},
-review:{title:'Hotel review practice',prompt:'You visited a hotel. What is a helpful, honest review?',choices:[['“The room was clean, but Wi-Fi was slow.”','right'],['“Best hotel ever!” without visiting.','wrong']],good:'Good review: specific, honest feedback is useful.',bad:'Reviews should be based on your real experience.'},
-brain:{title:'Quick brain teaser',prompt:'If 3 notebooks cost 6, how much do 5 notebooks cost at the same price?',choices:[['8','wrong'],['10','right'],['12','wrong']],good:'That’s right: each notebook costs 2, so 5 cost 10.',bad:'Try working out the cost of one notebook first.'}
-};
-const demo=document.getElementById('demo'),feedback=document.getElementById('feedback');
-function show(key){const d=demos[key];document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.demo===key));demo.innerHTML='<h3>'+d.title+'</h3><p>'+d.prompt+'</p>'+d.choices.map(c=>'<button class="choice" data-answer="'+c[1]+'">'+c[0]+'</button>').join('')+'<div class="feedback" id="feedback"></div>';demo.querySelectorAll('.choice').forEach(b=>b.addEventListener('click',()=>{demo.querySelectorAll('.choice').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');document.getElementById('feedback').textContent=b.dataset.answer==='right'?d.good:d.bad;}));}
-document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>show(b.dataset.demo)));show('ai');
-</script></body></html>
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("show");
+}
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+document.querySelectorAll("#navLinks a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    document.getElementById("navLinks").classList.remove("show");
+  });
+});
+</script>
+
+</body>
+</html>
