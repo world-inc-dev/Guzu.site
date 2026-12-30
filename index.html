@@ -893,10 +893,64 @@ footer {
     padding: 12px 17px;
   }
 }
+
+/* POLISHED LAYOUT REFINEMENTS */
+.container{width:min(1180px,calc(100% - 48px))}
+header{box-shadow:0 5px 24px rgba(16,42,67,.045)}
+.navbar{gap:28px}
+.nav-links{gap:clamp(14px,1.8vw,25px);white-space:nowrap}
+.nav-links a{transition:color .2s ease}
+.nav-actions{flex-shrink:0}
+.hero{padding:82px 0 76px}
+.hero-grid{gap:clamp(36px,5vw,72px)}
+.hero-copy{max-width:600px}
+.hero-label{letter-spacing:1px}
+.hero-image img{min-height:360px}
+section{scroll-margin-top:90px}
+.section-heading{margin-bottom:38px}
+.activity-grid{gap:24px}
+.activity-card{border-radius:20px}
+.activity-content{padding:25px}
+.guzu-language-chat{margin:0 0 52px;padding:48px 30px;border-radius:26px;overflow:hidden;background:linear-gradient(135deg,#102a43 0%,#173f5f 58%,#087f83 130%);box-shadow:0 18px 48px rgba(16,42,67,.13)}
+.guzu-language-chat>.container{width:100%;max-width:none}
+.guzu-language-chat .section-heading{margin-bottom:30px}
+.guzu-language-chat .section-heading h2{letter-spacing:-1.5px}
+.guzu-language-chat .eq-chat-grid{gap:16px}
+.guzu-language-chat .eq-person{min-height:94px;padding:16px;border-radius:15px;box-shadow:0 7px 22px rgba(0,0,0,.09)}
+.guzu-language-chat .eq-person>span:nth-child(2){gap:5px}
+.guzu-language-chat .eq-person>b{font-size:11px}
+.guzu-language-chat .eq-person .eq-reward{font-size:9px;color:#087f70}
+.eq-chat-window section{padding:0}
+.community{padding:82px 0}
+.learning-grid{gap:clamp(35px,5vw,70px)}
+.faq-list details{transition:border-color .2s ease,box-shadow .2s ease}
+.faq-list details[open]{border-color:#b9e9e2;box-shadow:0 8px 24px rgba(16,42,67,.05)}
+footer .logo{color:#fff}
+footer .logo span{color:var(--teal)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid rgba(22,184,166,.55);outline-offset:3px}
+@media(max-width:900px){
+ .container{width:min(100% - 36px,720px)}
+ .navbar{gap:14px}
+ .nav-links{gap:14px}
+ .hero{padding:62px 0}
+}
+@media(max-width:650px){
+ .container{width:calc(100% - 32px)}
+ .navbar{gap:10px}
+ .nav-actions{gap:7px}
+ .guzu-language-chat{padding:34px 16px;margin-bottom:38px;border-radius:20px}
+ .guzu-language-chat .eq-chat-grid{grid-template-columns:1fr}
+ .guzu-language-chat .eq-person{min-height:86px}
+ .community{padding:58px 0}
+ .hero-image img{min-height:250px}
+ .footer-links{gap:14px 18px}
+}
+
 </style>
 </head>
 
-<body>\n<!-- Selton Plus contact details: Tel 0754531542 | Email ecoduj333@gmail.com -->
+<body>
+<!-- Selton Plus contact details: Tel 0754531542 | Email ecoduj333@gmail.com -->
 
 <!-- HEADER -->
 
@@ -910,8 +964,9 @@ footer {
 
     <nav class="nav-links" id="navLinks">
       <a href="#activities">Activities</a>
-      <a href="#community">Community</a>\n      <a href="#global-chat">Global Chat</a>
-      <a href="#learning">Learning</a>\n      <a href="#global-chat">Global Chat</a>
+      <a href="#global-chat">Global Chat</a>
+      <a href="#learning">Learning</a>
+      <a href="#community">Community</a>
       <a href="#how">How It Works</a>
       <a href="#faq">FAQs</a>
     </nav>
@@ -1043,7 +1098,7 @@ footer {
       </p>
     </div>
 
-<div id="global-chat" class="community guzu-language-chat"><div class="container">
+<div id="global-chat" class="guzu-language-chat"><div class="container">
 <div class="section-heading"><div class="section-kicker">Languages & cultures</div><h2>Connect with perspectives worldwide</h2><p>Explore virtual language profiles from different countries and try short guided conversations. These are fictional, automated practice profiles—not real people or live users.</p></div>
 <div class="eq-chat-grid">
 <button class="eq-person" type="button" data-chat-person="Nadia"><span class="eq-avatar eq-a1"><img src="https://i.pravatar.cc/96?img=47" alt="Illustrative avatar for Nadia Brooks" loading="lazy"></span><span class="eq-person-info"><strong>Nadia Brooks</strong><small>🇨🇦 Canada · English</small><em>Automated virtual profile</em><b class="eq-reward">Language practice</b></span><b>Try Chat →</b><span class="eq-typing-note"><span class="eq-typing-copy">Start a conversation with Nadia</span><span class="eq-typing-dots" aria-hidden="true"><i></i><i></i><i></i></span></span></button>
@@ -1675,8 +1730,10 @@ form.addEventListener("submit",e=>{e.preventDefault();const value=input.value.tr
 
       <div class="footer-links">
         <a href="#activities">Activities</a>
-        <a href="#community">Community</a>\n      <a href="#global-chat">Global Chat</a>
-        <a href="#learning">Learning</a>\n      <a href="#global-chat">Global Chat</a>
+        <a href="#community">Community</a>
+      <a href="#global-chat">Global Chat</a>
+        <a href="#learning">Learning</a>
+      <a href="#global-chat">Global Chat</a>
         <a href="#how">How It Works</a>
         <a href="#faq">FAQs</a>
       </div>
@@ -1721,5 +1778,6 @@ document.querySelectorAll("#navLinks a").forEach(function(link) {
 });
 </script>
 
-<section id="contact" style="padding:30px 0;background:#0a1e30;color:white;text-align:center"><div class="container"><h2 style="color:white">Contact Selton Plus</h2><p style="margin:12px 0">Phone: <a href="tel:0754531542" style="color:#16b8a6">0754531542</a> · Email: <a href="mailto:ecoduj333@gmail.com" style="color:#16b8a6">ecoduj333@gmail.com</a></p></div></section>\n</body>
+<section id="contact" style="padding:30px 0;background:#0a1e30;color:white;text-align:center"><div class="container"><h2 style="color:white">Contact Selton Plus</h2><p style="margin:12px 0">Phone: <a href="tel:0754531542" style="color:#16b8a6">0754531542</a> · Email: <a href="mailto:ecoduj333@gmail.com" style="color:#16b8a6">ecoduj333@gmail.com</a></p></div></section>
+</body>
 </html>
